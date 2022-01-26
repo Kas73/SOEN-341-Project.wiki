@@ -1,1 +1,3 @@
-From 1:50pm to 2:15pm on 21-01-22
+* Sprint 1
+  * [Meeting 1](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-1)
+  * [Meeting 2](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-2)
