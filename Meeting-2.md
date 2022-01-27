@@ -1,8 +1,8 @@
 **Date:** 26 January, 2022
 
-**Start time:** 6:00PM
+**Start time:** 6:00 PM
 
-**End time:** 7:00PM
+**End time:** 7:00 PM
 
 **Agenda:**
   * Create the 3 high-level epics for the core features
