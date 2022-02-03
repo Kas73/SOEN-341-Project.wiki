@@ -28,7 +28,7 @@ Meeting Notes:
 - Assigning sub-tasks to individual team members
 - Decided on which framework was relevant to each task (from MERN)
 
-- Task Breakdown: 
+Task Breakdown: 
  * Database: Hugh, Gabriel
  * Login Page: Hugh
  * Create new user page: Mitchel, Kasra
