@@ -1,12 +1,12 @@
-Date: 17 February, 2022
+**Date**: 17 February, 2022
 
-Start time: 6:00 PM
+**Start time**: 6:00 PM
 
-End time: 
+**End time**: 
 
-Agenda:
+**Agenda**:
 
-Attendees:
+**Attendees**:
 
 * Kasra Kamjoo
 * Zachariya Javeri
@@ -17,4 +17,4 @@ Attendees:
 * Gabriel Brodeur
 * Hugh McKenzie
 
-Meeting Notes:
+**Meeting Notes**:
