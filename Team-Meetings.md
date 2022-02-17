@@ -3,3 +3,5 @@
   * [Meeting 2](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-2)
 * Sprint 2
   * [Meeting 3](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-3)
+  * [Meeting 4](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-4)
+  * [Meeting 5](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-5)
