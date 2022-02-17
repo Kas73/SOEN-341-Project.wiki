@@ -2,10 +2,10 @@
 
 **Start time:** 6:00 PM
 
-**End time:** 
+**End time:** 7:00
 
 **Agenda:**
-  * 
+  * Organizing ourselves to meet sprint 2 requirements
 
 **Attendees:**
 
@@ -19,5 +19,7 @@
   * Hugh McKenzie
 
 **Meeting Notes:**
-
+*Update issues
+*Create new tasks
+*Discussion of technology stack
   * 
