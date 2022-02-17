@@ -5,6 +5,7 @@
 **End time**: 
 
 **Agenda**:
+Assign to sprint 3 tasks
 
 **Attendees**:
 
