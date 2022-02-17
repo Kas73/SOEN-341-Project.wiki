@@ -8,13 +8,13 @@ Agenda:
 
 Attendees:
 
-Kasra Kamjoo
-Zachariya Javeri
-Hadjer Hamlat
-Omar Tawil
-Mitchel Scott-Bond
-Ankita Ingle
-Gabriel Brodeur
-Hugh McKenzie
+* Kasra Kamjoo
+* Zachariya Javeri
+* Hadjer Hamlat
+* Omar Tawil
+* Mitchel Scott-Bond
+* Ankita Ingle
+* Gabriel Brodeur
+* Hugh McKenzie
 
 Meeting Notes:
