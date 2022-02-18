@@ -5,7 +5,9 @@
 **End time**: 
 
 **Agenda**:
-Assign to sprint 3 tasks
+Assign sprint 3 tasks
+Ensuring that all members on the same page regarding current status of project
+Back-end engineers will demonstrate DB (and related) functionality
 
 **Attendees**:
 
@@ -18,4 +20,6 @@ Assign to sprint 3 tasks
 * Gabriel Brodeur
 * Hugh McKenzie
 
-**Meeting Notes**:
+**Meeting Notes**: 
+*it was agreed that the number of meetings should be increased to better meet sprint requirements; frequent, short meetings and an increased number of commits would further facilitate project development
+*tasks were assigned
