@@ -21,5 +21,6 @@ Back-end engineers will demonstrate DB (and related) functionality
 * Hugh McKenzie
 
 **Meeting Notes**: 
-*it was agreed that the number of meetings should be increased to better meet sprint requirements; frequent, short meetings and an increased number of commits would further facilitate project development
-*tasks were assigned
+
+* it was agreed that the number of meetings should be increased to better meet sprint requirements; frequent, short meetings and an increased number of commits would further facilitate project development
+* tasks were assigned
