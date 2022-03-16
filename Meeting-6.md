@@ -2,7 +2,7 @@
 
 **Start time**: 7:00 PM
 
-**End time**: 
+**End time**: 8:15 PM
 
 **Agenda**:
 Assign tasks, set up next 
