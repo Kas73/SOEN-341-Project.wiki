@@ -10,6 +10,7 @@
 **Attendees:** 
   * Kasra Kamjoo
   * Zachariya Javeri
+  * Hadjer Hamlat
   * Omar Tawil
   * Ankita Ingle
   * Gabriel Brodeur
