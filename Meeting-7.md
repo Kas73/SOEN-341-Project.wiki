@@ -18,7 +18,7 @@
   * Hugh McKenzie
 
 **Meeting Notes:** 
- *Double check usernames need to be done
- *Product table needs to be updated
- *Images to base64 to string
- *Add product needs to reflect newer products table
+ * Double check usernames need to be done
+ * Product table needs to be updated
+ * Images to base64 to string
+ * Add product needs to reflect newer products table
