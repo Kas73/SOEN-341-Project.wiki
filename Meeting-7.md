@@ -11,6 +11,7 @@
   * Kasra Kamjoo
   * Zachariya Javeri
   * Hadjer Hamlat
+  * Mitchel Scott-Bond
   * Omar Tawil
   * Ankita Ingle
   * Gabriel Brodeur
