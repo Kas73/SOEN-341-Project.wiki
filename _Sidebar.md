@@ -10,3 +10,4 @@
   * Sprint 3
     * [Meeting 6](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-6)
     * [Meeting 7](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-7)
+* [Architecture Block Diagram] (https://github.com/Kas73/SOEN-341-Project/wiki/Architecture-Block-Diagram)
