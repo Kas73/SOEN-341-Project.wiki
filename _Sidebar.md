@@ -12,4 +12,5 @@
     * [Meeting 7](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-7)
   * Sprint 4
     * [Meeting 8](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-8)
+    * [Meeting 9](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-9)
 * [Architecture Block Diagram](https://github.com/Kas73/SOEN-341-Project/wiki/Architecture-Block-Diagram)
