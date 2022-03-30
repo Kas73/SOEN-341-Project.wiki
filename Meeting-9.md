@@ -17,9 +17,12 @@
   * Hugh McKenzie
 
 **Meeting Notes:** 
- * 
- * 
- * 
- * 
- *
+ * Cookies tied to user for admin
+ * Nuke database for Category
+ * Payment methods checkout needs to be published -> add info on checkout not on sign up
+	* Made admin through database
+ * Checkout -> Redirect to list of purchases with chance to rate with stars + description, then add to product details page 
+ * Cart needs minimum of 1 item	
+ * Update cart too fast -> Empty field in cart -> Make it non interactable until loaded
+
 
