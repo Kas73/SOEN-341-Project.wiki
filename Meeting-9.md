@@ -14,7 +14,6 @@
   * Mitchel Scott-Bond
   * Omar Tawil
   * Ankita Ingle
-  * Gabriel Brodeur
   * Hugh McKenzie
 
 **Meeting Notes:** 
