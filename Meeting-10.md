@@ -15,9 +15,10 @@
   * Omar Tawil
   * Ankita Ingle
   * Hugh McKenzie
+  * Gabriel Brodeur
 
 **Meeting Notes:** 
- * Cookies tied to user for admin -> Still in progress.
+ * Cookies tied to user for admin -> Still in progress. 
  * Made admin through database -> Still in progress. 
 
  * Payment methods checkout needs to be published -> add info on checkout not on sign up
@@ -26,4 +27,4 @@
  * Checkout -> Redirect to list of purchases with chance to rate with stars + description, then add to product details page 
  * Automation/CI needs to be fixed and completed. 
  * Order history page needs to be implemented. 
- * 
+ 
