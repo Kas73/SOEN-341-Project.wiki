@@ -8,3 +8,6 @@
 * Sprint 3
   * [Meeting 6](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-6)
   * [Meeting 7](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-7)
+* Sprint 4
+  * [Meeting 8](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-8)
+  * [Meeting 9](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-9)
