@@ -24,5 +24,5 @@
  * Payment methods checkout needs to be published -> add info on checkout not on sign up 
  * Product order needs to be completed -> pull the cart and add it to the order database. (Gabe)
  * Checkout -> Redirect to list of purchases with chance to rate with stars + description, then add to product details page. (Hugh, Ankita, etc)
- * Automation/CI needs to be fixed and completed. (Kasra Zachary)
+ * Automation/CI needs to be fixed and completed. (Kasra, Zachariya)
  * Order history page needs to be implemented(Front-End). (Mitchel, Hadjer)
