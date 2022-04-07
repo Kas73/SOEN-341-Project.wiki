@@ -15,4 +15,5 @@
     * [Meeting 9](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-9)
     * [Meeting 10](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-10)
     * [Meeting 11](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-11)
+    * [Meeting 12](https://github.com/Kas73/SOEN-341-Project/wiki/Meeting-12)
 * [Architecture Block Diagram](https://github.com/Kas73/SOEN-341-Project/wiki/Architecture-Block-Diagram)
